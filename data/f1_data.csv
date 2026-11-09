@@ -7332,3 +7332,25 @@ season,round,race_name,circuit,driver,team,grid,position,points,status
 2026,19,,rodriguez,bottas,cadillac,21,20,0.0,Retired
 2026,19,,rodriguez,stroll,aston_martin,19,21,0.0,Retired
 2026,19,,rodriguez,alonso,aston_martin,17,22,0.0,Retired
+2026,20,,interlagos,norris,mclaren,1,1,25.0,Finished
+2026,20,,interlagos,max_verstappen,red_bull,21,2,18.0,Finished
+2026,20,,interlagos,hadjar,red_bull,5,3,15.0,Finished
+2026,20,,interlagos,russell,mercedes,7,4,12.0,Finished
+2026,20,,interlagos,antonelli,mercedes,2,5,10.0,Finished
+2026,20,,interlagos,piastri,mclaren,10,6,8.0,Finished
+2026,20,,interlagos,lawson,rb,3,7,6.0,Finished
+2026,20,,interlagos,leclerc,ferrari,14,8,4.0,Finished
+2026,20,,interlagos,hamilton,ferrari,20,9,2.0,Lapped
+2026,20,,interlagos,hulkenberg,audi,4,10,1.0,Lapped
+2026,20,,interlagos,arvid_lindblad,rb,18,11,0.0,Lapped
+2026,20,,interlagos,alonso,aston_martin,8,12,0.0,Lapped
+2026,20,,interlagos,colapinto,alpine,13,13,0.0,Lapped
+2026,20,,interlagos,gasly,alpine,15,14,0.0,Lapped
+2026,20,,interlagos,albon,williams,9,15,0.0,Lapped
+2026,20,,interlagos,bortoleto,audi,19,16,0.0,Lapped
+2026,20,,interlagos,bearman,haas,6,17,0.0,Lapped
+2026,20,,interlagos,perez,cadillac,22,18,0.0,Lapped
+2026,20,,interlagos,sainz,williams,12,19,0.0,Lapped
+2026,20,,interlagos,rafael_camara,haas,11,20,0.0,Lapped
+2026,20,,interlagos,stroll,aston_martin,16,21,0.0,Retired
+2026,20,,interlagos,bottas,cadillac,17,22,0.0,Did not start
