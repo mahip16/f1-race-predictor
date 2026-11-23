@@ -7354,3 +7354,25 @@ season,round,race_name,circuit,driver,team,grid,position,points,status
 2026,20,,interlagos,rafael_camara,haas,11,20,0.0,Lapped
 2026,20,,interlagos,stroll,aston_martin,16,21,0.0,Retired
 2026,20,,interlagos,bottas,cadillac,17,22,0.0,Did not start
+2026,21,,vegas,max_verstappen,red_bull,1,1,25.0,Finished
+2026,21,,vegas,norris,mclaren,3,2,18.0,Finished
+2026,21,,vegas,piastri,mclaren,17,3,15.0,Finished
+2026,21,,vegas,antonelli,mercedes,6,4,12.0,Finished
+2026,21,,vegas,gasly,alpine,8,5,10.0,Finished
+2026,21,,vegas,colapinto,alpine,9,6,8.0,Finished
+2026,21,,vegas,hamilton,ferrari,11,7,6.0,Finished
+2026,21,,vegas,sainz,williams,20,8,4.0,Finished
+2026,21,,vegas,russell,mercedes,2,9,2.0,Finished
+2026,21,,vegas,leclerc,ferrari,10,10,1.0,Finished
+2026,21,,vegas,hulkenberg,audi,12,11,0.0,Finished
+2026,21,,vegas,bortoleto,audi,13,12,0.0,Finished
+2026,21,,vegas,bearman,haas,22,13,0.0,Finished
+2026,21,,vegas,lawson,rb,7,14,0.0,Finished
+2026,21,,vegas,hadjar,red_bull,4,15,0.0,Finished
+2026,21,,vegas,rafael_camara,haas,15,16,0.0,Finished
+2026,21,,vegas,stroll,aston_martin,21,17,0.0,Finished
+2026,21,,vegas,bottas,cadillac,19,18,0.0,Finished
+2026,21,,vegas,alonso,aston_martin,18,19,0.0,Retired
+2026,21,,vegas,arvid_lindblad,rb,5,20,0.0,Retired
+2026,21,,vegas,perez,cadillac,16,21,0.0,Retired
+2026,21,,vegas,albon,williams,14,22,0.0,Did not start
