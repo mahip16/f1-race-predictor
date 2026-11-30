@@ -150,6 +150,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,albon,williams,16,14.0,0.0,Finished,0,0,18.666666666666668,0.0,0.20408163265306123,0.0,5.0,19.0,329.0,3,0
 2026,20,,interlagos,albon,williams,9,15.0,0.0,Lapped,0,0,16.333333333333332,0.0,0.20270270270270271,0.0,5.0,18.0,344.0,3,0
 2026,21,,vegas,albon,williams,14,22.0,0.0,Did not start,0,1,15.333333333333334,0.0,0.20134228187919462,0.0,5.0,18.0,354.0,3,0
+2026,22,,losail,albon,williams,17,17.0,0.0,Lapped,0,0,17.0,0.0,0.20666666666666667,1.3333333333333333,5.0,18.0,366.0,3,0
 2010,1,Bahrain Grand Prix,bahrain,alguersuari,Toro Rosso,18,13.0,0.0,Finished,0,0,,,,,0.0,,,0,0
 2010,2,Australian Grand Prix,albert_park,alguersuari,Toro Rosso,17,11.0,0.0,Finished,0,0,13.0,,0.0,0.0,0.0,11.0,25.0,0,0
 2010,3,Malaysian Grand Prix,sepang,alguersuari,Toro Rosso,14,9.0,2.0,Finished,0,0,12.0,,0.0,0.0,2.0,12.0,37.0,0,0
@@ -497,6 +498,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,alonso,aston_martin,17,22.0,0.0,Retired,0,1,13.333333333333334,0.0,0.19934640522875818,1.3333333333333333,7.0,16.0,327.0,3,0
 2026,20,,interlagos,alonso,aston_martin,8,12.0,0.0,Lapped,0,0,18.0,0.0,0.20195439739413681,0.0,7.0,16.0,342.0,3,0
 2026,21,,vegas,alonso,aston_martin,18,19.0,0.0,Retired,0,1,16.666666666666668,0.0,0.2012987012987013,0.0,7.0,16.0,352.0,3,0
+2026,22,,losail,alonso,aston_martin,19,20.0,0.0,Retired,0,1,17.666666666666668,0.0,0.20388349514563106,0.0,7.0,17.0,364.0,3,0
 2011,1,Australian Grand Prix,albert_park,ambrosio,Virgin,22,14.0,0.0,+4 Laps,0,0,,,,0.0,0.0,,,0,0
 2011,2,Malaysian Grand Prix,sepang,ambrosio,Virgin,22,20.0,0.0,Accident,0,1,14.0,,0.0,0.0,0.0,11.0,25.0,0,0
 2011,3,Chinese Grand Prix,shanghai,ambrosio,Virgin,21,20.0,0.0,+2 Laps,0,0,17.0,,0.5,0.0,0.0,14.0,50.0,0,0
@@ -562,6 +564,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,antonelli,mercedes,4,3.0,15.0,Finished,0,0,2.0,0.0,0.11904761904761904,21.333333333333332,349.0,1.0,0.0,3,0
 2026,20,,interlagos,antonelli,mercedes,2,5.0,10.0,Finished,0,0,2.3333333333333335,0.0,0.11627906976744186,23.0,359.0,1.0,0.0,3,0
 2026,21,,vegas,antonelli,mercedes,6,4.0,12.0,Finished,0,0,3.0,0.0,0.11363636363636363,24.666666666666668,371.0,1.0,0.0,3,0
+2026,22,,losail,antonelli,mercedes,2,1.0,25.0,Finished,1,0,4.0,0.0,0.1111111111111111,19.666666666666668,396.0,1.0,0.0,3,0
 2026,1,,albert_park,arvid_lindblad,rb,9,8.0,4.0,Lapped,0,0,,,,,4.0,,,3,0
 2026,2,,shanghai,arvid_lindblad,rb,15,12.0,0.0,Lapped,0,0,8.0,,0.0,4.0,4.0,8.0,21.0,3,0
 2026,3,,suzuka,arvid_lindblad,rb,10,14.0,0.0,Finished,0,0,10.0,,0.0,5.0,4.0,10.0,39.0,3,0
@@ -583,6 +586,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,arvid_lindblad,rb,8,18.0,0.0,Retired,0,1,12.333333333333334,,0.05555555555555555,5.0,37.0,11.0,297.0,3,0
 2026,20,,interlagos,arvid_lindblad,rb,18,11.0,0.0,Lapped,0,0,15.0,,0.10526315789473684,3.3333333333333335,37.0,11.0,312.0,3,0
 2026,21,,vegas,arvid_lindblad,rb,5,20.0,0.0,Retired,0,1,13.666666666666666,,0.1,3.3333333333333335,37.0,11.0,322.0,3,0
+2026,22,,losail,arvid_lindblad,rb,8,22.0,0.0,Retired,0,1,16.333333333333332,,0.14285714285714285,2.6666666666666665,37.0,12.0,334.0,3,0
 2010,1,Bahrain Grand Prix,bahrain,barrichello,Williams,11,10.0,1.0,Finished,0,0,,,,,1.0,,,0,0
 2010,2,Australian Grand Prix,albert_park,barrichello,Williams,8,8.0,4.0,Finished,0,0,10.0,,0.0,1.0,5.0,10.0,24.0,0,0
 2010,3,Malaysian Grand Prix,sepang,barrichello,Williams,7,12.0,0.0,+1 Lap,0,0,9.0,,0.0,2.5,5.0,11.0,32.0,0,0
@@ -669,6 +673,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,bearman,haas,14,19.0,0.0,Retired,0,1,16.0,0.0,0.17777777777777778,0.0,19.0,13.0,315.0,3,0
 2026,20,,interlagos,bearman,haas,6,17.0,0.0,Lapped,0,0,17.666666666666668,0.0,0.1956521739130435,0.0,19.0,13.0,330.0,3,0
 2026,21,,vegas,bearman,haas,22,13.0,0.0,Finished,0,0,19.333333333333332,0.0,0.19148936170212766,0.0,19.0,13.0,340.0,3,0
+2026,22,,losail,bearman,haas,11,11.0,0.0,Lapped,0,0,16.333333333333332,0.0,0.1875,0.0,19.0,13.0,352.0,3,0
 2025,1,Australian Grand Prix,albert_park,bortoleto,Sauber,15,16.0,0.0,Retired,0,1,,,,1.3333333333333333,0.0,,,2,0
 2025,2,Chinese Grand Prix,shanghai,bortoleto,Sauber,19,14.0,0.0,Lapped,0,0,16.0,,1.0,3.3333333333333335,0.0,11.0,25.0,2,0
 2025,3,Japanese Grand Prix,suzuka,bortoleto,Sauber,17,19.0,0.0,Finished,0,0,15.0,,0.5,2.0,0.0,14.0,43.0,2,0
@@ -714,6 +719,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,bortoleto,audi,13,11.0,0.0,Finished,0,0,17.666666666666668,0.0,0.16666666666666666,1.3333333333333333,10.0,15.0,324.0,3,0
 2026,20,,interlagos,bortoleto,audi,19,16.0,0.0,Lapped,0,0,15.333333333333334,0.0,0.16279069767441862,1.3333333333333333,10.0,15.0,339.0,3,0
 2026,21,,vegas,bortoleto,audi,13,12.0,0.0,Finished,0,0,13.333333333333334,0.0,0.1590909090909091,0.3333333333333333,10.0,15.0,349.0,3,0
+2026,22,,losail,bortoleto,audi,13,10.0,1.0,Lapped,0,0,13.0,0.0,0.15555555555555556,0.3333333333333333,11.0,16.0,361.0,3,0
 2013,1,Australian Grand Prix,albert_park,bottas,Williams,16,14.0,0.0,+1 Lap,0,0,,,,5.666666666666667,0.0,,,0,0
 2013,2,Malaysian Grand Prix,sepang,bottas,Williams,18,11.0,0.0,Finished,0,0,14.0,,0.0,1.0,0.0,11.0,25.0,0,0
 2013,3,Chinese Grand Prix,shanghai,bottas,Williams,16,13.0,0.0,Finished,0,0,12.5,,0.0,0.0,0.0,15.0,40.0,0,0
@@ -982,6 +988,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,bottas,cadillac,21,20.0,0.0,Retired,0,1,20.333333333333332,0.0,0.1471698113207547,0.0,0.0,20.0,334.0,3,0
 2026,20,,interlagos,bottas,cadillac,17,22.0,0.0,Did not start,0,1,19.666666666666668,0.0,0.15037593984962405,0.0,0.0,19.0,349.0,3,0
 2026,21,,vegas,bottas,cadillac,19,18.0,0.0,Finished,0,0,20.666666666666668,0.0,0.15355805243445692,0.0,0.0,19.0,359.0,3,0
+2026,22,,losail,bottas,cadillac,21,19.0,0.0,Lapped,0,0,20.0,0.0,0.15298507462686567,0.0,0.0,19.0,371.0,3,0
 2017,17,United States Grand Prix,americas,brendon_hartley,Toro Rosso,19,13.0,0.0,+1 Lap,0,0,,,,4.0,0.0,,,1,0
 2017,18,Mexican Grand Prix,rodriguez,brendon_hartley,Toro Rosso,17,20.0,0.0,Engine,0,1,13.0,,0.0,0.3333333333333333,0.0,19.0,331.0,1,0
 2017,19,Brazilian Grand Prix,interlagos,brendon_hartley,Toro Rosso,18,20.0,0.0,Engine,0,1,16.5,,0.5,0.3333333333333333,0.0,18.0,333.0,1,0
@@ -1322,6 +1329,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,colapinto,alpine,11,8.0,4.0,Finished,0,0,18.333333333333332,0.0,0.15555555555555556,0.3333333333333333,31.0,12.0,307.0,3,0
 2026,20,,interlagos,colapinto,alpine,13,13.0,0.0,Lapped,0,0,16.666666666666668,0.0,0.15217391304347827,2.0,31.0,12.0,318.0,3,0
 2026,21,,vegas,colapinto,alpine,9,6.0,8.0,Finished,0,0,14.0,0.0,0.14893617021276595,2.0,39.0,12.0,328.0,3,0
+2026,22,,losail,colapinto,alpine,14,13.0,0.0,Lapped,0,0,9.0,0.0,0.14583333333333334,7.666666666666667,39.0,11.0,332.0,3,0
 2022,16,Italian Grand Prix,monza,de_vries,Williams,8,9.0,2.0,Finished,0,0,,,,0.3333333333333333,2.0,,,2,0
 2023,1,Bahrain Grand Prix,bahrain,de_vries,AlphaTauri,19,14.0,0.0,+1 Lap,0,0,9.0,,0.0,0.0,0.0,19.0,317.0,2,0
 2023,2,Saudi Arabian Grand Prix,jeddah,de_vries,AlphaTauri,18,14.0,0.0,Finished,0,0,11.5,,0.0,0.0,0.0,11.0,25.0,2,0
@@ -1655,6 +1663,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,gasly,alpine,9,10.0,1.0,Finished,0,0,12.333333333333334,0.0,0.15306122448979592,0.3333333333333333,41.0,10.0,294.0,3,0
 2026,20,,interlagos,gasly,alpine,15,14.0,0.0,Lapped,0,0,10.333333333333334,0.0,0.15228426395939088,2.0,41.0,10.0,308.0,3,0
 2026,21,,vegas,gasly,alpine,8,5.0,10.0,Finished,0,0,11.333333333333334,0.0,0.15151515151515152,2.0,51.0,10.0,318.0,3,0
+2026,22,,losail,gasly,alpine,12,14.0,0.0,Lapped,0,0,9.666666666666666,0.0,0.1507537688442211,7.666666666666667,51.0,10.0,320.0,3,0
 2017,1,Australian Grand Prix,albert_park,giovinazzi,Sauber,16,12.0,0.0,+2 Laps,0,0,,,,0.6666666666666666,0.0,,,1,0
 2017,2,Chinese Grand Prix,shanghai,giovinazzi,Sauber,18,20.0,0.0,Accident,0,1,12.0,,0.0,0.6666666666666666,0.0,11.0,25.0,1,0
 2019,1,Australian Grand Prix,albert_park,giovinazzi,Alfa Romeo,14,15.0,0.0,+1 Lap,0,0,16.0,0.0,0.5,,0.0,13.0,43.0,1,0
@@ -2069,6 +2078,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,hadjar,red_bull,7,12.0,0.0,Finished,0,0,7.0,0.0,0.1282051282051282,28.0,105.0,8.0,229.0,3,0
 2026,20,,interlagos,hadjar,red_bull,5,3.0,15.0,Finished,0,0,9.333333333333334,0.0,0.125,24.666666666666668,120.0,8.0,244.0,3,0
 2026,21,,vegas,hadjar,red_bull,4,15.0,0.0,Finished,0,0,7.0,0.0,0.12195121951219512,27.0,120.0,8.0,239.0,3,0
+2026,22,,losail,hadjar,red_bull,5,8.0,4.0,Finished,0,0,10.0,0.0,0.11904761904761904,27.666666666666668,124.0,8.0,251.0,3,0
 2010,1,Bahrain Grand Prix,bahrain,hamilton,McLaren,4,3.0,15.0,Finished,0,0,,,,,15.0,,,0,0
 2010,2,Australian Grand Prix,albert_park,hamilton,McLaren,11,6.0,8.0,Finished,0,0,3.0,,0.0,21.0,23.0,3.0,10.0,0,0
 2010,3,Malaysian Grand Prix,sepang,hamilton,McLaren,20,6.0,8.0,Finished,0,0,4.5,,0.0,27.0,31.0,4.0,14.0,0,0
@@ -2418,6 +2428,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,hamilton,ferrari,1,2.0,18.0,Finished,0,0,4.333333333333333,0.2,0.09248554913294797,27.666666666666668,232.0,3.0,120.0,3,0
 2026,20,,interlagos,hamilton,ferrari,20,9.0,2.0,Lapped,0,0,4.0,0.2,0.09221902017291066,28.666666666666668,234.0,3.0,117.0,3,0
 2026,21,,vegas,hamilton,ferrari,11,7.0,6.0,Finished,0,0,5.0,0.0,0.09195402298850575,22.0,240.0,3.0,125.0,3,0
+2026,22,,losail,hamilton,ferrari,9,6.0,8.0,Finished,0,0,6.0,0.25,0.09169054441260745,14.333333333333334,248.0,3.0,131.0,3,0
 2016,1,Australian Grand Prix,albert_park,haryanto,Manor Marussia,22,20.0,0.0,Mechanical,0,1,,,,0.0,0.0,,,1,0
 2016,2,Bahrain Grand Prix,bahrain,haryanto,Manor Marussia,20,17.0,0.0,+1 Lap,0,0,20.0,,1.0,0.0,0.0,11.0,25.0,1,0
 2016,3,Chinese Grand Prix,shanghai,haryanto,Manor Marussia,20,21.0,0.0,+1 Lap,0,0,18.5,,0.5,0.0,0.0,14.0,50.0,1,0
@@ -2721,6 +2732,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,hulkenberg,audi,10,16.0,0.0,Finished,0,0,10.0,0.0,0.20220588235294118,1.3333333333333333,11.0,14.0,323.0,3,0
 2026,20,,interlagos,hulkenberg,audi,4,10.0,1.0,Lapped,0,0,11.666666666666666,0.0,0.20146520146520147,1.3333333333333333,12.0,14.0,338.0,3,0
 2026,21,,vegas,hulkenberg,audi,12,11.0,0.0,Finished,0,0,12.333333333333334,0.0,0.20072992700729927,0.3333333333333333,12.0,14.0,347.0,3,0
+2026,22,,losail,hulkenberg,audi,15,12.0,0.0,Lapped,0,0,12.333333333333334,0.0,0.2,0.3333333333333333,12.0,14.0,359.0,3,0
 2016,1,Australian Grand Prix,albert_park,jolyon_palmer,Renault,13,11.0,0.0,Finished,0,0,,,,0.3333333333333333,0.0,,,1,0
 2016,2,Bahrain Grand Prix,bahrain,jolyon_palmer,Renault,19,20.0,0.0,Hydraulics,0,1,11.0,,0.0,0.3333333333333333,0.0,11.0,25.0,1,0
 2016,3,Chinese Grand Prix,shanghai,jolyon_palmer,Renault,19,22.0,0.0,+1 Lap,0,0,15.5,,0.5,0.3333333333333333,0.0,14.0,50.0,1,0
@@ -3415,6 +3427,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,lawson,rb,22,9.0,2.0,Finished,0,0,7.666666666666667,0.0,0.1320754716981132,5.0,72.0,9.0,264.0,3,0
 2026,20,,interlagos,lawson,rb,3,7.0,6.0,Finished,0,0,8.333333333333334,0.0,0.12962962962962962,3.3333333333333335,78.0,9.0,277.0,3,0
 2026,21,,vegas,lawson,rb,7,14.0,0.0,Finished,0,0,8.333333333333334,0.0,0.12727272727272726,3.3333333333333335,78.0,9.0,281.0,3,0
+2026,22,,losail,lawson,rb,10,9.0,2.0,Lapped,0,0,10.0,0.0,0.125,2.6666666666666665,80.0,9.0,293.0,3,0
 2018,1,Australian Grand Prix,albert_park,leclerc,Sauber,18,13.0,0.0,Finished,0,0,,,,0.0,0.0,,,1,0
 2018,2,Bahrain Grand Prix,bahrain,leclerc,Sauber,19,12.0,0.0,+1 Lap,0,0,13.0,,0.0,0.0,0.0,11.0,25.0,1,0
 2018,3,Chinese Grand Prix,shanghai,leclerc,Sauber,19,19.0,0.0,Finished,0,0,12.5,,0.0,0.6666666666666666,0.0,15.0,50.0,1,0
@@ -3609,6 +3622,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,leclerc,ferrari,3,4.0,12.0,Finished,0,0,2.6666666666666665,0.0,0.15706806282722513,27.666666666666668,211.0,5.0,135.0,3,0
 2026,20,,interlagos,leclerc,ferrari,14,8.0,4.0,Finished,0,0,2.6666666666666665,0.0,0.15625,28.666666666666668,215.0,5.0,138.0,3,0
 2026,21,,vegas,leclerc,ferrari,10,10.0,1.0,Finished,0,0,4.666666666666667,0.0,0.15544041450777202,22.0,216.0,5.0,144.0,3,0
+2026,22,,losail,leclerc,ferrari,7,7.0,6.0,Finished,0,0,7.333333333333333,0.0,0.15463917525773196,14.333333333333334,222.0,6.0,155.0,3,0
 2010,1,Bahrain Grand Prix,bahrain,liuzzi,Force India,12,9.0,2.0,Finished,0,0,,,,,2.0,,,0,0
 2010,2,Australian Grand Prix,albert_park,liuzzi,Force India,13,7.0,6.0,Finished,0,0,9.0,,0.0,2.0,8.0,9.0,23.0,0,0
 2010,3,Malaysian Grand Prix,sepang,liuzzi,Force India,10,20.0,0.0,Throttle,0,1,8.0,,0.0,4.0,8.0,9.0,29.0,0,0
@@ -4152,6 +4166,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,max_verstappen,red_bull,5,1.0,25.0,Finished,1,0,1.6666666666666667,0.5,0.14741035856573706,28.0,241.0,2.0,118.0,3,0
 2026,20,,interlagos,max_verstappen,red_bull,21,2.0,18.0,Finished,0,0,1.6666666666666667,0.3,0.14682539682539683,24.666666666666668,259.0,2.0,108.0,3,0
 2026,21,,vegas,max_verstappen,red_bull,1,1.0,25.0,Finished,1,0,2.0,0.6666666666666666,0.14624505928853754,27.0,284.0,2.0,100.0,3,0
+2026,22,,losail,max_verstappen,red_bull,6,4.0,12.0,Finished,0,0,1.3333333333333333,0.75,0.14566929133858267,27.666666666666668,296.0,2.0,87.0,3,0
 2021,1,Bahrain Grand Prix,bahrain,mazepin,Haas F1 Team,19,20.0,0.0,Accident,0,1,,,,0.0,0.0,,,1,0
 2021,2,Emilia Romagna Grand Prix,imola,mazepin,Haas F1 Team,19,17.0,0.0,+2 Laps,0,0,20.0,,1.0,0.0,0.0,11.0,25.0,1,0
 2021,3,Portuguese Grand Prix,portimao,mazepin,Haas F1 Team,20,19.0,0.0,+2 Laps,0,0,18.5,,0.5,0.0,0.0,14.0,44.0,1,0
@@ -4502,6 +4517,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,norris,mclaren,6,5.0,10.0,Finished,0,0,6.0,0.16666666666666666,0.11176470588235295,16.0,188.0,6.0,156.0,3,0
 2026,20,,interlagos,norris,mclaren,1,1.0,25.0,Finished,1,0,4.666666666666667,0.16666666666666666,0.1111111111111111,18.0,213.0,6.0,161.0,3,0
 2026,21,,vegas,norris,mclaren,3,2.0,18.0,Finished,0,0,3.6666666666666665,0.0,0.11046511627906977,21.666666666666668,231.0,6.0,146.0,3,0
+2026,22,,losail,norris,mclaren,3,5.0,10.0,Finished,0,0,2.6666666666666665,0.0,0.10982658959537572,27.333333333333332,241.0,4.0,140.0,3,0
 2016,13,Belgian Grand Prix,spa,ocon,Manor Marussia,17,16.0,0.0,+1 Lap,0,0,,,,0.0,0.0,,,1,0
 2016,14,Italian Grand Prix,monza,ocon,Manor Marussia,22,18.0,0.0,+2 Laps,0,0,16.0,,0.0,0.0,0.0,18.0,232.0,1,0
 2016,15,Singapore Grand Prix,marina_bay,ocon,Manor Marussia,21,18.0,0.0,+2 Laps,0,0,17.0,,0.0,0.0,0.0,18.0,250.0,1,0
@@ -5004,6 +5020,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,perez,cadillac,20,17.0,0.0,Finished,0,0,18.333333333333332,0.0,0.15282392026578073,0.0,0.0,20.0,334.0,3,0
 2026,20,,interlagos,perez,cadillac,22,18.0,0.0,Lapped,0,0,17.666666666666668,0.0,0.152317880794702,0.0,0.0,19.0,349.0,3,0
 2026,21,,vegas,perez,cadillac,16,21.0,0.0,Retired,0,1,18.0,0.0,0.15181518151815182,0.0,0.0,19.0,359.0,3,0
+2026,22,,losail,perez,cadillac,22,18.0,0.0,Lapped,0,0,18.666666666666668,0.0,0.15460526315789475,0.0,0.0,19.0,371.0,3,0
 2010,1,Bahrain Grand Prix,bahrain,petrov,Renault,17,20.0,0.0,Suspension,0,1,,,,,0.0,,,0,0
 2010,2,Australian Grand Prix,albert_park,petrov,Renault,18,20.0,0.0,Spun off,0,1,20.0,,1.0,0.0,0.0,11.0,25.0,0,0
 2010,3,Malaysian Grand Prix,sepang,petrov,Renault,11,20.0,0.0,Gearbox,0,1,20.0,,1.0,9.0,0.0,12.0,37.0,0,0
@@ -5153,6 +5170,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,piastri,mclaren,12,7.0,6.0,Finished,0,0,6.0,0.0,0.09090909090909091,16.0,129.0,7.0,211.0,3,0
 2026,20,,interlagos,piastri,mclaren,10,6.0,8.0,Finished,0,0,6.333333333333333,0.0,0.0898876404494382,18.0,137.0,7.0,220.0,3,0
 2026,21,,vegas,piastri,mclaren,17,3.0,15.0,Finished,0,0,6.666666666666667,0.0,0.08888888888888889,21.666666666666668,152.0,7.0,222.0,3,0
+2026,22,,losail,piastri,mclaren,4,3.0,15.0,Finished,0,0,5.333333333333333,0.0,0.08791208791208792,27.333333333333332,167.0,7.0,219.0,3,0
 2012,1,Australian Grand Prix,albert_park,pic,Marussia,21,15.0,0.0,+5 Laps,0,0,,,,,0.0,,,0,0
 2012,2,Malaysian Grand Prix,sepang,pic,Marussia,21,20.0,0.0,+2 Laps,0,0,15.0,,0.0,0.0,0.0,11.0,25.0,0,0
 2012,3,Chinese Grand Prix,shanghai,pic,Marussia,21,20.0,0.0,+1 Lap,0,0,17.5,,0.0,0.0,0.0,15.0,35.0,0,0
@@ -5196,6 +5214,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2020,17,Abu Dhabi Grand Prix,yas_marina,pietro_fittipaldi,Haas F1 Team,17,19.0,0.0,+2 Laps,0,0,17.0,,0.0,0.0,0.0,18.0,205.0,1,0
 2026,20,,interlagos,rafael_camara,haas,11,20.0,0.0,Lapped,0,0,,,,0.0,0.0,,,3,0
 2026,21,,vegas,rafael_camara,haas,15,16.0,0.0,Finished,0,0,20.0,,0.0,0.0,0.0,19.0,359.0,3,0
+2026,22,,losail,rafael_camara,haas,18,16.0,0.0,Lapped,0,0,18.0,,0.0,0.0,0.0,19.0,371.0,3,0
 2012,1,Australian Grand Prix,albert_park,raikkonen,Lotus F1,17,7.0,6.0,Finished,0,0,,,,,6.0,,,0,0
 2012,2,Malaysian Grand Prix,sepang,raikkonen,Lotus F1,10,5.0,10.0,Finished,0,0,7.0,,0.0,6.0,16.0,7.0,19.0,0,0
 2012,3,Chinese Grand Prix,shanghai,raikkonen,Lotus F1,4,14.0,0.0,Finished,0,0,6.0,,0.0,8.0,16.0,7.0,19.0,0,0
@@ -6056,6 +6075,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,russell,mercedes,2,6.0,8.0,Finished,0,0,12.333333333333334,0.0,0.13529411764705881,21.333333333333332,216.0,4.0,126.0,3,0
 2026,20,,interlagos,russell,mercedes,7,4.0,12.0,Finished,0,0,7.666666666666667,0.16666666666666666,0.13450292397660818,23.0,228.0,4.0,133.0,3,0
 2026,21,,vegas,russell,mercedes,2,9.0,2.0,Finished,0,0,6.0,0.3333333333333333,0.13372093023255813,24.666666666666668,230.0,4.0,131.0,3,0
+2026,22,,losail,russell,mercedes,1,2.0,18.0,Finished,0,0,6.333333333333333,0.0,0.1329479768786127,19.666666666666668,248.0,5.0,141.0,3,0
 2026,19,,rodriguez,ryo_hirakawa,haas,18,13.0,0.0,Finished,0,0,,,,0.0,0.0,,,3,0
 2015,1,Australian Grand Prix,albert_park,sainz,Toro Rosso,7,9.0,2.0,+1 Lap,0,0,,,,0.3333333333333333,2.0,,,1,0
 2015,2,Malaysian Grand Prix,sepang,sainz,Toro Rosso,15,8.0,4.0,+1 Lap,0,0,9.0,,0.0,0.6666666666666666,6.0,9.0,23.0,1,0
@@ -6310,6 +6330,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,sainz,williams,15,15.0,0.0,Finished,0,0,16.333333333333332,0.1,0.192,0.0,7.0,16.0,327.0,3,0
 2026,20,,interlagos,sainz,williams,12,19.0,0.0,Lapped,0,0,15.666666666666666,0.0,0.19123505976095617,0.0,7.0,16.0,342.0,3,0
 2026,21,,vegas,sainz,williams,20,8.0,4.0,Finished,0,0,17.333333333333332,0.0,0.19047619047619047,0.0,11.0,16.0,352.0,3,0
+2026,22,,losail,sainz,williams,16,15.0,0.0,Lapped,0,0,14.0,0.0,0.18972332015810275,1.3333333333333333,11.0,15.0,360.0,3,0
 2023,1,Bahrain Grand Prix,bahrain,sargeant,Williams,16,12.0,0.0,+1 Lap,0,0,,,,0.0,0.0,,,2,0
 2023,2,Saudi Arabian Grand Prix,jeddah,sargeant,Williams,20,16.0,0.0,Finished,0,0,12.0,,0.0,0.3333333333333333,0.0,11.0,25.0,2,0
 2023,3,Australian Grand Prix,albert_park,sargeant,Williams,18,16.0,0.0,Collision,0,1,14.0,,0.0,0.3333333333333333,0.0,14.0,44.0,2,0
@@ -6598,6 +6619,7 @@ season,round,race_name,circuit,driver,team,grid,position,points,status,won,dnf,d
 2026,19,,rodriguez,stroll,aston_martin,19,21.0,0.0,Retired,0,1,15.666666666666666,0.0,0.21052631578947367,1.3333333333333333,0.0,20.0,334.0,3,0
 2026,20,,interlagos,stroll,aston_martin,16,21.0,0.0,Retired,0,1,18.666666666666668,0.0,0.21428571428571427,0.0,0.0,19.0,349.0,3,0
 2026,21,,vegas,stroll,aston_martin,21,17.0,0.0,Finished,0,0,19.0,0.0,0.21800947867298578,0.0,0.0,19.0,359.0,3,0
+2026,22,,losail,stroll,aston_martin,20,21.0,0.0,Retired,0,1,19.666666666666668,0.0,0.2169811320754717,0.0,0.0,19.0,371.0,3,0
 2010,1,Bahrain Grand Prix,bahrain,sutil,Force India,10,12.0,0.0,Finished,0,0,,,,,0.0,,,0,0
 2010,2,Australian Grand Prix,albert_park,sutil,Force India,10,20.0,0.0,Engine,0,1,12.0,,0.0,2.0,0.0,11.0,25.0,0,0
 2010,3,Malaysian Grand Prix,sepang,sutil,Force India,4,5.0,10.0,Finished,0,0,16.0,,0.5,4.0,10.0,12.0,37.0,0,0

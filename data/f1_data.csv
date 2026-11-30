@@ -7376,3 +7376,25 @@ season,round,race_name,circuit,driver,team,grid,position,points,status
 2026,21,,vegas,arvid_lindblad,rb,5,20,0.0,Retired
 2026,21,,vegas,perez,cadillac,16,21,0.0,Retired
 2026,21,,vegas,albon,williams,14,22,0.0,Did not start
+2026,22,,losail,antonelli,mercedes,2,1,25.0,Finished
+2026,22,,losail,russell,mercedes,1,2,18.0,Finished
+2026,22,,losail,piastri,mclaren,4,3,15.0,Finished
+2026,22,,losail,max_verstappen,red_bull,6,4,12.0,Finished
+2026,22,,losail,norris,mclaren,3,5,10.0,Finished
+2026,22,,losail,hamilton,ferrari,9,6,8.0,Finished
+2026,22,,losail,leclerc,ferrari,7,7,6.0,Finished
+2026,22,,losail,hadjar,red_bull,5,8,4.0,Finished
+2026,22,,losail,lawson,rb,10,9,2.0,Lapped
+2026,22,,losail,bortoleto,audi,13,10,1.0,Lapped
+2026,22,,losail,bearman,haas,11,11,0.0,Lapped
+2026,22,,losail,hulkenberg,audi,15,12,0.0,Lapped
+2026,22,,losail,colapinto,alpine,14,13,0.0,Lapped
+2026,22,,losail,gasly,alpine,12,14,0.0,Lapped
+2026,22,,losail,sainz,williams,16,15,0.0,Lapped
+2026,22,,losail,rafael_camara,haas,18,16,0.0,Lapped
+2026,22,,losail,albon,williams,17,17,0.0,Lapped
+2026,22,,losail,perez,cadillac,22,18,0.0,Lapped
+2026,22,,losail,bottas,cadillac,21,19,0.0,Lapped
+2026,22,,losail,alonso,aston_martin,19,20,0.0,Retired
+2026,22,,losail,stroll,aston_martin,20,21,0.0,Retired
+2026,22,,losail,arvid_lindblad,rb,8,22,0.0,Retired
